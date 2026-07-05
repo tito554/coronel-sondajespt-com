@@ -1,0 +1,40 @@
+# Sondajespt — Coronel
+
+> Geotechnical engineering services in Coronel, Chile.
+
+## Services
+- [Anclajes](https://coronel.sondajespt.com/anclajes/)
+- [Calicatas Exploratorias](https://coronel.sondajespt.com/calicatas-exploratorias/)
+- [Cimentaciones](https://coronel.sondajespt.com/cimentaciones/)
+- [Columnas Grava](https://coronel.sondajespt.com/columnas-grava/)
+- [Ensayo Triaxial](https://coronel.sondajespt.com/ensayo-triaxial/)
+- [Estabilidad Taludes](https://coronel.sondajespt.com/estabilidad-taludes/)
+- [Excavaciones Profundas](https://coronel.sondajespt.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://coronel.sondajespt.com/excavaciones-subterraneo/)
+- [Exploracion](https://coronel.sondajespt.com/exploracion/)
+- [Geofisica](https://coronel.sondajespt.com/geofisica/)
+- [Geotecnia Vial](https://coronel.sondajespt.com/geotecnia-vial/)
+- [Grouting](https://coronel.sondajespt.com/grouting/)
+- [Laboratorio In Situ](https://coronel.sondajespt.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://coronel.sondajespt.com/laboratorio-lab/)
+- [Licuefaccion](https://coronel.sondajespt.com/licuefaccion/)
+- [Limites Atterberg](https://coronel.sondajespt.com/limites-atterberg/)
+- [Masw Vs30](https://coronel.sondajespt.com/masw-vs30/)
+- [Mejoramiento](https://coronel.sondajespt.com/mejoramiento/)
+- [Monitoreo Excavaciones](https://coronel.sondajespt.com/monitoreo-excavaciones/)
+- [Pavimento Flexible](https://coronel.sondajespt.com/pavimento-flexible/)
+- [Permeabilidad Campo](https://coronel.sondajespt.com/permeabilidad-campo/)
+- [Pilotes](https://coronel.sondajespt.com/pilotes/)
+- [Placa De Carga](https://coronel.sondajespt.com/placa-de-carga/)
+- [Resistividad Electrica Sev](https://coronel.sondajespt.com/resistividad-electrica-sev/)
+- [Sismica](https://coronel.sondajespt.com/sismica/)
+- [Sondaje Spt](https://coronel.sondajespt.com/sondaje-spt/)
+- [Taludes](https://coronel.sondajespt.com/taludes/)
+- [Vibrocompactacion](https://coronel.sondajespt.com/vibrocompactacion/)
+
+## Contact
+- Website: https://coronel.sondajespt.com/
+
+## About
+This site provides geotechnical engineering services in Coronel, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
